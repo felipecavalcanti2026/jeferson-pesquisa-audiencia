@@ -133,6 +133,10 @@ section{position:relative}
 .strip .tag.a{left:clamp(16px,4vw,56px);top:clamp(16px,4vw,48px)}
 .strip .tag.b{right:clamp(16px,4vw,56px);bottom:clamp(16px,4vw,48px);background:var(--red);color:var(--bone)}
 .strip-q{font-family:var(--serif);font-style:italic;color:var(--red);font-size:clamp(26px,3.3vw,46px);line-height:1.2;max-width:980px;margin-top:clamp(40px,5vw,64px)}
+.strip-ctx{max-width:860px;margin-top:22px;font-size:17px;color:var(--tx)}
+.open .how{margin-top:14px;font-size:15.5px;color:rgba(231,226,218,.88)}
+.open .how b{color:var(--bone)}
+.open .how+.quote{margin-top:8px}
 .strip-q small{display:block;font-family:var(--sans);font-style:normal;font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--mut);margin-bottom:16px}
 
 /* ROTEIRO */
@@ -328,7 +332,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <span class="tag b">Mesma sala</span>
   </div>
   <div class="wrap">
-    <p class="strip-q rv"><small>Dia 2 · Story de abertura</small>“Pedi a mesma coisa quatro vezes e veio a mesma sala. Isso tem nome: medíocremente incrível.”</p>
+    <p class="strip-q rv"><small>Dia 2 · Story de abertura</small>“Pedi para a IA a mesma sala de luxo quatro vezes. Vieram quatro imagens bonitas e quase iguais. Eu chamo isso de medíocremente incrível: impressiona, mas qualquer pessoa consegue.”</p>
+    <p class="strip-ctx rv"><b>O contexto:</b> quando todo mundo faz o mesmo pedido genérico, a IA devolve a mesma sala para todo mundo. É a ideia central do curso (aula 1.3, “Medíocremente incrível”). No Dia 2, o Jeferson mostra isso na prática antes de perguntar como o público usa IA.</p>
   </div>
 </section>
 
@@ -370,7 +375,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
           <h3 class="rv">IA hoje</h3>
           <div class="open rv">
             <span class="k">Story de abertura</span>
-            <p class="quote">Mostrar as 4 salas de luxo geradas com o mesmo pedido: “Pedi a mesma coisa quatro vezes e veio a mesma sala. Isso tem nome: medíocremente incrível.”</p>
+            <p class="how"><b>O que mostrar:</b> 4 imagens de sala de luxo geradas na IA com exatamente o mesmo pedido, lado a lado. As quatro saem quase iguais.</p>
+            <p class="how"><b>O que falar:</b></p>
+            <p class="quote">“Pedi para a IA a mesma sala de luxo quatro vezes. Vieram quatro imagens bonitas e quase iguais. Eu chamo isso de medíocremente incrível: impressiona, mas qualquer pessoa consegue.”</p>
             <p class="obj"><b>Objetivo do dia:</b> Entender como o público usa IA hoje e o que frustra.</p>
           </div>
           <ul class="qs">
